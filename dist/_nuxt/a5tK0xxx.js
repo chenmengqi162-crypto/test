@@ -1,0 +1,1 @@
+import{m as c,r,f as t,o,e as n,k as _}from"./BrCsOpuZ.js";const d={class:"hasSet"},p={key:0},l={__name:"ModelCenterHasSet",setup(m,{expose:a}){const e=r([]);return a({hasSet:e}),(h,s)=>(o(),t("div",d,[e.value.length>0?(o(),t("div",p,[...s[0]||(s[0]=[_("h4",{class:"f14"},"已安装的应用",-1)])])):n("",!0)]))}},i=c(l,[["__scopeId","data-v-c9d794bc"]]);export{i as h};

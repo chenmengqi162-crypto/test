@@ -1,0 +1,1 @@
+const t=p=>window.$http.get({url:"/api/appInfo/queryOrgAppList",data:p}),n=p=>window.$http.get({url:"/api/appDetailIntroduction/listByAppId",data:p}),r=p=>window.$http.post({url:"/api/orgAppSwitch/updateAppOpenSwitch",json:p});export{n as a,t as q,r as u};

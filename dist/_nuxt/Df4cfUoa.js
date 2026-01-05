@@ -1,0 +1,1 @@
+import{f as n,o as s,k as r,c as u,d as c,B as l,t as d,n as _}from"./BrCsOpuZ.js";const B={__name:"about",setup(p){const o=d(),e=()=>{o.go(-1)};return(i,t)=>{const a=l;return s(),n("div",null,[t[1]||(t[1]=r("div",null,"about",-1)),u(a,{onClick:e},{default:c(()=>[...t[0]||(t[0]=[_("返回",-1)])]),_:1})])}}};export{B as default};

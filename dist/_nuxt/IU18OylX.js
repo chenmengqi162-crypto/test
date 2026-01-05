@@ -1,0 +1,1 @@
+import{b as t}from"./B-8nTno2.js";import{aa as r,b as o,o as a}from"./BrCsOpuZ.js";import"./mSTu88FQ.js";import"./JoniBKlU.js";import"./B8Mia5sd.js";import"./xlNoaBGe.js";import"./DpKiGoCR.js";const l={__name:"index",setup(e){return r({title:"维护大师v3-场所管理"}),(p,i)=>(a(),o(t))}};export{l as default};

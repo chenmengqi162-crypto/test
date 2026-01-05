@@ -1,0 +1,1 @@
+import{m as s,f as o,o as t,k as a,bN as c}from"./BrCsOpuZ.js";const n={},r={class:"slyout clearfix"},d={class:"inSlayout borderRadius10"};function _(e,l){return t(),o("div",r,[a("div",d,[c(e.$slots,"default",{},void 0,!0)])])}const u=Object.assign(s(n,[["render",_],["__scopeId","data-v-d54478e1"]]),{__name:"HomeSlayout"});export{u as s};
